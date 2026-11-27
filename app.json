@@ -1,0 +1,33 @@
+{
+  "id": "nginx-prometheus-exporter",
+  "recipe": "nginx-prometheus-exporter-v1",
+  "version": "1.5.3.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-nginx-prometheus-exporter#readme",
+  "official": "https://github.com/nginx/nginx-prometheus-exporter",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "NGINX Prometheus Exporter",
+      "auth": "NGINX and contributors",
+      "descript": "Collect NGINX connection and request counters and expose them in Prometheus format.",
+      "important": "Requires an existing NGINX metrics endpoint. The exporter listens on NAS loopback port 19544.",
+      "release_note": "Initial TOS package based on NGINX Prometheus Exporter 1.5.3."
+    },
+    "zh-cn": {
+      "name": "NGINX Prometheus Exporter",
+      "auth": "NGINX 及其他贡献者",
+      "descript": "采集 NGINX 的连接和请求计数，并以 Prometheus 格式提供指标。",
+      "important": "需要已有的 NGINX 指标端点。Exporter 在 NAS 回环端口 19544 提供指标。",
+      "release_note": "基于 NGINX Prometheus Exporter 1.5.3 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "NGINX Prometheus Exporter",
+      "auth": "NGINX 及其他貢獻者",
+      "descript": "收集 NGINX 的連線及請求計數，並以 Prometheus 格式提供指標。",
+      "important": "需要現有的 NGINX 指標端點。Exporter 在 NAS 回環連接埠 19544 提供指標。",
+      "release_note": "以 NGINX Prometheus Exporter 1.5.3 為基礎的首個 TOS 版本。"
+    }
+  }
+}
